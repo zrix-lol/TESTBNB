@@ -1,0 +1,2 @@
+# TESTBNB
+testing payment
